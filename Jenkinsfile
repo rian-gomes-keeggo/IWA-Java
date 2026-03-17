@@ -8,5 +8,17 @@ pipeline {
                 
             }
         }
+        stage('Build') {
+            steps {
+                echo 'Hello World2'
+
+            }
+        }
+        stage('Fortify SAST') {
+            steps {
+                sh 'fcli teste'
+
+            }
+        }
     }
 }
